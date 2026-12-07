@@ -66,9 +66,9 @@
       sec.hidden = isScreenedOut;
     });
 
-    const q11Vals = getCheckedValues("q11");
-    const hasExclusiveNonUser = q11Vals.includes("未使用过任何超前消费工具");
-    const hasCreditTools = q11Vals.some((v) => v !== "未使用过任何超前消费工具");
+    const q7Vals = getCheckedValues("q7");
+    const hasExclusiveNonUser = q7Vals.includes("未使用过任何超前消费工具");
+    const hasCreditTools = q7Vals.some((v) => v !== "未使用过任何超前消费工具");
 
     branchUsers.hidden = !hasCreditTools;
     branchNonUsers.hidden = !hasExclusiveNonUser;
@@ -76,11 +76,11 @@
     if (isScreenedOut) {
       railBranchHint.textContent = "已触发样本甄别终止（非在读高校学生）";
     } else if (hasCreditTools) {
-      railBranchHint.textContent = "当前分支：超前消费使用人群（含 Q12–Q16）";
+      railBranchHint.textContent = "当前分支：超前消费使用人群（含 Q8–Q11）";
     } else if (hasExclusiveNonUser) {
       railBranchHint.textContent = "当前分支：未使用超前消费人群（已跳至原因题）";
     } else {
-      railBranchHint.textContent = "含动态跳题分支，将在 Q11 后自动匹配题目";
+      railBranchHint.textContent = "含动态跳题分支，将在 Q7 后自动匹配题目";
     }
 
     updateProgress();
@@ -95,7 +95,6 @@
     const name = target.name;
     const allInputs = Array.from(block.querySelectorAll(`input[name="${name}"]`));
 
-    // Q11 互斥控制
     if (target.dataset.exclusive === "true" && target.checked) {
       allInputs.forEach((input) => {
         if (input !== target) input.checked = false;
@@ -106,7 +105,6 @@
       });
     }
 
-    // 最多选 N 项控制
     const maxAllowed = Number(block.dataset.max || 0);
     if (maxAllowed > 0) {
       const checked = allInputs.filter((input) => input.checked);
@@ -219,10 +217,10 @@
      ------------------------------- */
   function collectFormData() {
     const durationSec = Math.max(1, Math.round((Date.now() - surveyStartTime) / 1000));
-    const singleNames = ["q1", "q2", "q3", "q4", "q6", "q8", "q10", "q12", "q13", "q16a", "q17"];
-    const multiNames = ["q5", "q7", "q11", "q14", "q15", "q16b", "q19"];
-    const likertQ9 = ["q9_a", "q9_b", "q9_c", "q9_d", "q9_e", "q9_f"];
-    const likertQ18 = ["q18_a", "q18_b", "q18_c", "q18_d"];
+    const singleNames = ["q1", "q2", "q3", "q4", "q6", "q8", "q11a", "q12"];
+    const multiNames = ["q7", "q9", "q10", "q11b"];
+    const likertQ5 = ["q5_a", "q5_b", "q5_c", "q5_d", "q5_e"];
+    const likertQ13 = ["q13_a", "q13_b", "q13_c", "q13_d"];
 
     const data = {
       meta: {
@@ -243,22 +241,21 @@
       if (vals.length > 0) data.answers[name] = vals;
     });
 
-    likertQ9.forEach((name) => {
+    likertQ5.forEach((name) => {
       const val = getCheckedValues(name)[0];
       if (val) data.answers[name] = Number(val);
     });
 
-    likertQ18.forEach((name) => {
+    likertQ13.forEach((name) => {
       const val = getCheckedValues(name)[0];
       if (val) data.answers[name] = Number(val);
     });
 
-    data.answers.q20 = document.getElementById("q20Input").value.trim();
-    data.answers.q21 = document.getElementById("q21Input").value.trim();
+    data.answers.q14 = document.getElementById("q14Input").value.trim();
 
     data.qualityCheck = {
-      attentionCheckPassed: data.answers.q9_e === 4,
-      branch: (data.answers.q11 || []).includes("未使用过任何超前消费工具") ? "non_user" : "credit_user"
+      attentionCheckPassed: data.answers.q5_d === 4,
+      branch: (data.answers.q7 || []).includes("未使用过任何超前消费工具") ? "non_user" : "credit_user"
     };
 
     return data;
@@ -267,18 +264,17 @@
   function computePersona(data) {
     const a = data.answers;
 
-    // 理性规划指数 (0 - 100)：正向项 q9_a, q9_b, q9_f；反向项 q9_c, q9_d；加上记账习惯 q8
-    const q9a = a.q9_a || 3;
-    const q9b = a.q9_b || 3;
-    const q9cRev = 6 - (a.q9_c || 3);
-    const q9dRev = 6 - (a.q9_d || 3);
-    const q9f = a.q9_f || 3;
-    const rawScaleAvg = (q9a + q9b + q9cRev + q9dRev + q9f) / 5; // 1..5
+    // 理性规划指数 (0 - 100)：正向项 q5_a, q5_b, q5_e；反向项 q5_c；结合预算习惯 q4
+    const q5a = a.q5_a || 3;
+    const q5b = a.q5_b || 3;
+    const q5cRev = 6 - (a.q5_c || 3);
+    const q5e = a.q5_e || 3;
+    const rawScaleAvg = (q5a + q5b + q5cRev + q5e) / 4; // 1..5
 
     let bonus = 0;
-    if (a.q8 === "严格预算并复盘") bonus = 10;
-    else if (a.q8 === "偶尔查看账单") bonus = 4;
-    else if (a.q8 === "从不做预算") bonus = -6;
+    if (a.q4 === "严格预算并复盘") bonus = 10;
+    else if (a.q4 === "偶尔查看账单") bonus = 4;
+    else if (a.q4 === "从不做预算") bonus = -6;
 
     const rationalScore = Math.max(15, Math.min(99, Math.round(((rawScaleAvg - 1) / 4) * 85 + 10 + bonus)));
 
@@ -287,12 +283,11 @@
     let creditScoreNum = 0;
 
     if (data.qualityCheck.branch === "credit_user") {
-      const ratioMap = {
-        "10%及以下": 1,
-        "11%-30%": 2,
-        "31%-50%": 3,
-        "51%-80%": 4,
-        "80%以上": 5
+      const freqMap = {
+        "曾开通目前已基本停用": 1,
+        "仅大额或急需时": 2,
+        "每周数次": 3,
+        "高频默认支付": 4
       };
       const repayMap = {
         "轻松全额按时还清": 1,
@@ -300,9 +295,9 @@
         "使用过最低还款或分期": 4,
         "曾逾期或跨平台周转": 5
       };
-      const ratioPt = ratioMap[a.q13] || 2;
-      const repayPt = repayMap[a.q16a] || 1;
-      creditScoreNum = ratioPt + repayPt;
+      const freqPt = freqMap[a.q8] || 2;
+      const repayPt = repayMap[a.q11a] || 1;
+      creditScoreNum = freqPt + repayPt;
 
       if (creditScoreNum <= 3) creditLevel = "低（工具便利型）";
       else if (creditScoreNum <= 6) creditLevel = "中（周转平衡型）";
@@ -323,7 +318,7 @@
       personaSummary = "您虽然使用花呗或免息分期等工具，但主要出于支付便利或折扣优惠，能够严守预算边界并轻松全额还款，属于典型的“驾驭工具而非被工具牵引”。";
     } else if (creditScoreNum >= 7) {
       personaType = "高杠杆承压型";
-      personaSummary = "您当前的超前消费占比较高或已伴随还款挤压感。建议暂停非刚需分期，梳理各平台实际年化利率（APR），逐步建立月度现金流缓冲。";
+      personaSummary = "您当前的信用支付频率偏高或已伴随还款挤压感。建议暂停非刚需分期，梳理各平台实际年化利率（APR），逐步建立月度现金流缓冲。";
     } else {
       personaType = "弹性平衡型";
       personaSummary = "您在享受信用支付带来的现金流灵活性的同时，基本保持了整体可控，但在直播种草与促销节点仍建议设定硬性支出上限。";
@@ -342,7 +337,7 @@
     const qcEl = document.getElementById("qualityCheckNote");
     qcEl.textContent = data.qualityCheck.attentionCheckPassed
       ? `质控校验通过（作答耗时 ${data.meta.durationSeconds} 秒 · 注意力检验正确）`
-      : `提示：第 Q9 注意力检验项未按要求选择“4（比较符合）”，正式调研清洗时该类样本通常会被复核。`;
+      : `提示：第 Q5 注意力检验项未按要求选择“4（比较符合）”，正式调研清洗时该类样本通常会被复核。`;
 
     form.hidden = true;
     resultPanel.hidden = false;
@@ -418,7 +413,7 @@
       if (block) clearBlockError(block);
     }
 
-    if (target.name === "q1" || target.name === "q11") {
+    if (target.name === "q1" || target.name === "q7") {
       updateScreeningAndBranches();
     } else {
       updateProgress();
@@ -460,6 +455,7 @@
     resultPanel.hidden = true;
     form.hidden = false;
     form.reset();
+
     const setRadio = (name, value) => {
       const el = form.querySelector(`input[name="${name}"][value="${value}"]`);
       if (el) el.checked = true;
@@ -474,44 +470,33 @@
     setRadio("q1", "本科在读");
     setRadio("q2", "三年级");
     setRadio("q3", "经管类");
-    setRadio("q4", "一线及新一线城市");
-    setChecks("q5", ["家庭定期给付", "兼职实习"]);
-    setRadio("q6", "1501-2000元");
-    setChecks("q7", ["日常餐饮零食", "学习考证资料", "社交娱乐游戏"]);
-    setRadio("q8", "严格预算并复盘");
+    setRadio("q4", "严格预算并复盘");
 
-    setRadio("q9_a", "4");
-    setRadio("q9_b", "4");
-    setRadio("q9_c", "2");
-    setRadio("q9_d", "2");
-    setRadio("q9_e", "4");
-    setRadio("q9_f", "4");
+    setRadio("q5_a", "4");
+    setRadio("q5_b", "4");
+    setRadio("q5_c", "2");
+    setRadio("q5_d", "4");
+    setRadio("q5_e", "4");
 
-    setRadio("q10", "压缩后续开支");
-    setChecks("q11", ["支付宝花呗/借呗", "京东白条/金条"]);
+    setRadio("q6", "压缩后续开支");
+    setChecks("q7", ["支付宝花呗/借呗", "京东白条/金条"]);
 
     updateScreeningAndBranches();
 
-    setRadio("q12", "仅大额或急需时");
-    setRadio("q13", "11%-30%");
-    setChecks("q14", ["数码电子换新", "学习考证培训"]);
-    setChecks("q15", ["免息优惠划算", "平滑现金流压力"]);
-    setRadio("q16a", "轻松全额按时还清");
+    setRadio("q8", "仅大额或急需时");
+    setChecks("q9", ["数码电子换新", "学习考证培训"]);
+    setChecks("q10", ["免息优惠划算", "平滑现金流压力"]);
+    setRadio("q11a", "轻松全额按时还清");
 
-    setRadio("q17", "非常清楚并会换算APR");
-    setRadio("q18_a", "4");
-    setRadio("q18_b", "5");
-    setRadio("q18_c", "4");
-    setRadio("q18_d", "5");
-    setChecks("q19", ["高校普及实用理财教育", "平台显性标明APR并取消默认勾选", "个人养成记账与强制储蓄"]);
+    setRadio("q12", "非常清楚并会换算APR");
+    setRadio("q13_a", "4");
+    setRadio("q13_b", "5");
+    setRadio("q13_c", "4");
+    setRadio("q13_d", "5");
 
-    const q20 = document.getElementById("q20Input");
-    q20.value = "买非必需品前先放购物车冷静三天，优先看真实需求而不是直播间满减。";
-    q20.dispatchEvent(new Event("input"));
-
-    const q21 = document.getElementById("q21Input");
-    q21.value = "建议调研后续可以对比大一新生与大四毕业生在分期意愿上的变化。";
-    q21.dispatchEvent(new Event("input"));
+    const q14 = document.getElementById("q14Input");
+    q14.value = "买非必需品前先放购物车冷静三天，建议电商平台取消结账默认勾选信用支付。";
+    q14.dispatchEvent(new Event("input"));
 
     document.querySelectorAll(".question-block").forEach(clearBlockError);
     updateProgress();

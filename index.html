@@ -20,7 +20,7 @@
     <div class="mobile-header-inner">
       <span class="mobile-brand">正大杯大学生消费现状调研</span>
       <div class="mobile-header-actions">
-        <span class="mobile-progress-text" id="mobileProgressText">0 / 15 必答题</span>
+        <span class="mobile-progress-text" id="mobileProgressText">0 / 10 必答题</span>
         <button type="button" class="blueprint-toggle-btn mobile-toggle" id="mobileBlueprintToggle" aria-pressed="false">
           竞赛批注
         </button>
@@ -42,7 +42,7 @@
           </a>
           <a href="#part-1" class="rail-nav-item" data-section="part-1">
             <span class="nav-dot"></span>
-            <span>一、基本特征与甄别</span>
+            <span>一、身份甄别与背景</span>
           </a>
           <a href="#part-2" class="rail-nav-item" data-section="part-2">
             <span class="nav-dot"></span>
@@ -58,19 +58,19 @@
           </a>
           <a href="#part-5" class="rail-nav-item" data-section="part-5">
             <span class="nav-dot"></span>
-            <span>五、开放建议与补充</span>
+            <span>五、开放建议</span>
           </a>
         </nav>
 
         <div class="rail-progress-panel">
           <div class="rail-progress-row">
             <span class="rail-progress-label">作答进度</span>
-            <span class="rail-progress-count" id="railProgressCount">0 / 15</span>
+            <span class="rail-progress-count" id="railProgressCount">0 / 10</span>
           </div>
           <div class="rail-progress-meter">
             <div class="rail-progress-fill" id="railProgressFill"></div>
           </div>
-          <p class="rail-branch-hint" id="railBranchHint">含动态跳题分支，仅展示与您相关的题目</p>
+          <p class="rail-branch-hint" id="railBranchHint">含动态跳题分支，将在 Q7 后自动匹配题目</p>
         </div>
 
         <div class="rail-tools">
@@ -90,7 +90,7 @@
         <div class="cover-kicker">社会调查研究问卷（编号 ZDC-2026-FIN）</div>
         <h1 class="cover-title">当代大学生理性消费与超前消费现状调查</h1>
         <p class="cover-lead">
-          同学您好！我们是“正大杯”全国大学生市场调查与分析大赛参赛调研团队。为客观了解当代在校大学生在日常消费决策、预算管理以及信用/分期消费工具使用上的真实状况，特开展本次匿名调研。
+          同学您好！我们是“正大杯”全国大学生市场调查与分析大赛参赛调研团队。为客观了解当代在校大学生在日常消费决策、预算规划以及信用/分期消费工具使用上的真实状况，特开展本次精简匿名调研。
         </p>
 
         <div class="cover-meta-grid">
@@ -100,16 +100,16 @@
           </div>
           <div class="meta-cell">
             <span class="meta-label">预计耗时</span>
-            <span class="meta-value">约 3 至 4 分钟</span>
+            <span class="meta-value">约 2 分钟（11–14 题）</span>
           </div>
           <div class="meta-cell">
             <span class="meta-label">隐私承诺</span>
-            <span class="meta-value">严格匿名，仅用于学术分析</span>
+            <span class="meta-value">严格匿名，不涉及个人收入隐私</span>
           </div>
         </div>
 
         <div class="blueprint-note" data-blueprint>
-          <strong>课题组设计说明：</strong>本问卷围绕“计划行为理论（TPB）”与“心理账户理论”构建，全卷共 5 大模块 21 题，内置受访者身份甄别、注意力检验（Trap Question）及超前消费行为条件跳题逻辑，支持信效度检验、Logistic 回归与聚类画像分析。
+          <strong>课题组精简版说明：</strong>围绕“理性规划—超前消费行为—金融风险认知”主轴精选 11–14 题，剔除与主题关联较弱及敏感度较高的费用水平题，保留受访者甄别、注意力检验（Q5d）与条件跳题分支，兼顾高回收率与建模分析深度。
         </div>
 
         <div class="cover-actions">
@@ -124,8 +124,8 @@
         <section class="survey-section" id="part-1">
           <header class="section-header">
             <span class="section-tag">第一部分</span>
-            <h2 class="section-title">基本特征与受访者甄别</h2>
-            <p class="section-desc">本部分用于确认样本有效性及后续交叉分组对比。</p>
+            <h2 class="section-title">身份甄别与基础背景</h2>
+            <p class="section-desc">仅保留与群体对比直接相关的 3 项基本信息，全程匿名。</p>
           </header>
 
           <!-- Q1 -->
@@ -138,7 +138,7 @@
               </div>
             </div>
             <div class="blueprint-note" data-blueprint>
-              <strong>测量目的：</strong>抽样框甄别题。若受访者选择“非在读高校学生”，前端自动中止后续问卷并提示退出，确保总样本 100% 符合目标总体定义。
+              <strong>测量目的：</strong>抽样框甄别题。若受访者选择“非在读高校学生”，前端自动中止后续作答并隐藏无关题目，确保有效样本 100% 为目标总体。
             </div>
             <div class="options-grid cols-2">
               <label class="option-item">
@@ -216,7 +216,7 @@
                 </div>
               </div>
               <div class="blueprint-note" data-blueprint>
-                <strong>分析用途：</strong>检验经管类学生因具备一定金融/财务知识背景，其实际年化利率认知与非经管类学生是否存在显著差异（独立样本检验 / 卡方检验）。
+                <strong>分析用途：</strong>检验经管类学生与非经管类学生在消费规划习惯及实际年化利率认知上是否存在显著差异（卡方检验 / 单因素方差分析）。
               </div>
               <div class="options-stack">
                 <label class="option-item">
@@ -237,109 +237,420 @@
               </div>
               <p class="field-error" role="alert"></p>
             </div>
+          </div>
+        </section>
 
-            <!-- Q4 -->
-            <div class="question-block" data-qid="q4" data-required="true">
+        <!-- 第二部分 -->
+        <section class="survey-section" id="part-2" data-qualified-only>
+          <header class="section-header">
+            <span class="section-tag">第二部分</span>
+            <h2 class="section-title">日常消费习惯与理性消费倾向</h2>
+            <p class="section-desc">请结合您近半年来的真实消费决策习惯作答，选项没有对错之分。</p>
+          </header>
+
+          <!-- Q4 -->
+          <div class="question-block" data-qid="q4" data-required="true">
+            <div class="question-head">
+              <span class="q-num">Q4</span>
+              <div class="q-text-wrap">
+                <label class="q-title">在日常消费中，您是否有制定预算或记录账单的习惯？<span class="req-mark">*</span></label>
+                <span class="q-type-hint">单选题</span>
+              </div>
+            </div>
+            <div class="options-stack">
+              <label class="option-item">
+                <input type="radio" name="q4" value="严格预算并复盘" />
+                <span class="option-box"></span>
+                <span class="option-label">每月大致规划预算，并定期查看或记录收支账单</span>
+              </label>
+              <label class="option-item">
+                <input type="radio" name="q4" value="偶尔查看账单" />
+                <span class="option-box"></span>
+                <span class="option-label">较少主动记账，仅在大额消费或月末感觉钱紧时查看</span>
+              </label>
+              <label class="option-item">
+                <input type="radio" name="q4" value="从不做预算" />
+                <span class="option-box"></span>
+                <span class="option-label">基本不做预算或记账，随用随花</span>
+              </label>
+            </div>
+            <p class="field-error" role="alert"></p>
+          </div>
+
+          <!-- Q5 量表矩阵 -->
+          <div class="question-block" data-qid="q5" data-required="true" data-type="matrix">
+            <div class="question-head">
+              <span class="q-num">Q5</span>
+              <div class="q-text-wrap">
+                <label class="q-title">请根据您过去半年的真实消费体验，评价对以下描述的符合程度：<span class="req-mark">*</span></label>
+                <span class="q-type-hint">5级 Likert 量表矩阵（1 = 非常不符合，5 = 非常符合）</span>
+              </div>
+            </div>
+            <div class="blueprint-note" data-blueprint>
+              <strong>核心量表与质控：</strong>测量“比价规划（a）”“预算自控（b）”“营销冲动（c，反向计分）”“储蓄留存（e）”四个核心维度，用于计算 Cronbach's α 信度系数及构建理性消费得分；其中 <strong>Q5d</strong> 为注意力检验题。
+            </div>
+
+            <div class="likert-matrix" role="group" aria-label="理性消费倾向评分">
+              <div class="likert-header-row" aria-hidden="true">
+                <div class="likert-stmt-col">测量题项</div>
+                <div class="likert-scale-cols">
+                  <span>1<br /><small>非常不符合</small></span>
+                  <span>2<br /><small>不太符合</small></span>
+                  <span>3<br /><small>一般</small></span>
+                  <span>4<br /><small>比较符合</small></span>
+                  <span>5<br /><small>非常符合</small></span>
+                </div>
+              </div>
+
+              <div class="likert-row" data-subqid="q5_a">
+                <div class="likert-stmt">购买非必需品前，我通常会跨平台比价或等待促销折扣后再下单。</div>
+                <div class="likert-options">
+                  <label class="likert-cell"><input type="radio" name="q5_a" value="1" /><span>1</span><small class="mobile-scale-label">非常不符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_a" value="2" /><span>2</span><small class="mobile-scale-label">不太符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_a" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_a" value="4" /><span>4</span><small class="mobile-scale-label">比较符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_a" value="5" /><span>5</span><small class="mobile-scale-label">非常符合</small></label>
+                </div>
+              </div>
+
+              <div class="likert-row" data-subqid="q5_b">
+                <div class="likert-stmt">当心仪商品超出本月剩余预算时，我能够果断放弃或延后购买。</div>
+                <div class="likert-options">
+                  <label class="likert-cell"><input type="radio" name="q5_b" value="1" /><span>1</span><small class="mobile-scale-label">非常不符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_b" value="2" /><span>2</span><small class="mobile-scale-label">不太符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_b" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_b" value="4" /><span>4</span><small class="mobile-scale-label">比较符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_b" value="5" /><span>5</span><small class="mobile-scale-label">非常符合</small></label>
+                </div>
+              </div>
+
+              <div class="likert-row" data-subqid="q5_c">
+                <div class="likert-stmt">面对直播间“限时秒杀”“满减凑单”或博主种草时，我容易产生计划外下单。</div>
+                <div class="likert-options">
+                  <label class="likert-cell"><input type="radio" name="q5_c" value="1" /><span>1</span><small class="mobile-scale-label">非常不符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_c" value="2" /><span>2</span><small class="mobile-scale-label">不太符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_c" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_c" value="4" /><span>4</span><small class="mobile-scale-label">比较符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_c" value="5" /><span>5</span><small class="mobile-scale-label">非常符合</small></label>
+                </div>
+              </div>
+
+              <div class="likert-row is-check-row" data-subqid="q5_d">
+                <div class="likert-stmt">为确保问卷填写认真有效，本题请直接选择“4（比较符合）”。</div>
+                <div class="likert-options">
+                  <label class="likert-cell"><input type="radio" name="q5_d" value="1" /><span>1</span><small class="mobile-scale-label">非常不符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_d" value="2" /><span>2</span><small class="mobile-scale-label">不太符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_d" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_d" value="4" /><span>4</span><small class="mobile-scale-label">比较符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_d" value="5" /><span>5</span><small class="mobile-scale-label">非常符合</small></label>
+                </div>
+              </div>
+
+              <div class="likert-row" data-subqid="q5_e">
+                <div class="likert-stmt">我会提前留出一部分结余作为应急储备，避免出现资金断档。</div>
+                <div class="likert-options">
+                  <label class="likert-cell"><input type="radio" name="q5_e" value="1" /><span>1</span><small class="mobile-scale-label">非常不符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_e" value="2" /><span>2</span><small class="mobile-scale-label">不太符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_e" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_e" value="4" /><span>4</span><small class="mobile-scale-label">比较符合</small></label>
+                  <label class="likert-cell"><input type="radio" name="q5_e" value="5" /><span>5</span><small class="mobile-scale-label">非常符合</small></label>
+                </div>
+              </div>
+            </div>
+            <p class="field-error" role="alert"></p>
+          </div>
+
+          <!-- Q6 -->
+          <div class="question-block" data-qid="q6" data-required="true">
+            <div class="question-head">
+              <span class="q-num">Q6</span>
+              <div class="q-text-wrap">
+                <label class="q-title">当日常遇到较大额需求或临时资金偏紧时，您通常优先采取哪种方式应对？<span class="req-mark">*</span></label>
+                <span class="q-type-hint">单选题</span>
+              </div>
+            </div>
+            <div class="options-grid cols-2">
+              <label class="option-item">
+                <input type="radio" name="q6" value="压缩后续开支" />
+                <span class="option-box"></span>
+                <span class="option-label">主动压缩后续几周的餐饮或娱乐开销</span>
+              </label>
+              <label class="option-item">
+                <input type="radio" name="q6" value="动用存款或兼职" />
+                <span class="option-box"></span>
+                <span class="option-label">动用个人既有储蓄或通过兼职补足</span>
+              </label>
+              <label class="option-item">
+                <input type="radio" name="q6" value="向家人求助" />
+                <span class="option-box"></span>
+                <span class="option-label">向父母或亲友申请临时周转</span>
+              </label>
+              <label class="option-item">
+                <input type="radio" name="q6" value="使用信用工具" />
+                <span class="option-box"></span>
+                <span class="option-label">使用花呗、白条或分期等信用方式延后支付</span>
+              </label>
+            </div>
+            <p class="field-error" role="alert"></p>
+          </div>
+        </section>
+
+        <!-- 第三部分 -->
+        <section class="survey-section" id="part-3" data-qualified-only>
+          <header class="section-header">
+            <span class="section-tag">第三部分</span>
+            <h2 class="section-title">超前消费行为现状与动因</h2>
+            <p class="section-desc">本部分所指“超前消费工具”包括花呗、白条、分付、信用卡、先用后付及消费分期等产品。</p>
+          </header>
+
+          <!-- Q7 核心分流题 -->
+          <div class="question-block" data-qid="q7" data-required="true">
+            <div class="question-head">
+              <span class="q-num">Q7</span>
+              <div class="q-text-wrap">
+                <label class="q-title">在过去一年中，您使用过以下哪些具有“先消费、后付款”或分期性质的工具？<span class="req-mark">*</span></label>
+                <span class="q-type-hint">多选题 · 选择最后一项将自动跳过使用细节题</span>
+              </div>
+            </div>
+            <div class="blueprint-note" data-blueprint>
+              <strong>跳题分流核心：</strong>选“未使用过任何上述超前消费工具”时，自动互斥清除其他选项并跳转至 <strong>Q11b（未使用原因）</strong>；勾选任意信用工具则展开 <strong>Q8–Q11a</strong> 行为题组。
+            </div>
+            <div class="options-grid cols-2">
+              <label class="option-item is-checkbox">
+                <input type="checkbox" name="q7" value="支付宝花呗/借呗" />
+                <span class="option-box"></span>
+                <span class="option-label">支付宝花呗 / 借呗</span>
+              </label>
+              <label class="option-item is-checkbox">
+                <input type="checkbox" name="q7" value="京东白条/金条" />
+                <span class="option-box"></span>
+                <span class="option-label">京东白条 / 金条</span>
+              </label>
+              <label class="option-item is-checkbox">
+                <input type="checkbox" name="q7" value="微信分付/微粒贷" />
+                <span class="option-box"></span>
+                <span class="option-label">微信分付 / 微粒贷</span>
+              </label>
+              <label class="option-item is-checkbox">
+                <input type="checkbox" name="q7" value="银行信用卡或校园卡" />
+                <span class="option-box"></span>
+                <span class="option-label">银行信用卡或校园分期卡</span>
+              </label>
+              <label class="option-item is-checkbox">
+                <input type="checkbox" name="q7" value="电商平台自带分期" />
+                <span class="option-box"></span>
+                <span class="option-label">电商平台“先用后付”或自带分期</span>
+              </label>
+              <label class="option-item is-checkbox">
+                <input type="checkbox" name="q7" value="其他信用分期工具" />
+                <span class="option-box"></span>
+                <span class="option-label">其他分期商城或小额信贷服务</span>
+              </label>
+              <label class="option-item is-checkbox is-exclusive span-full">
+                <input type="checkbox" name="q7" value="未使用过任何超前消费工具" data-exclusive="true" />
+                <span class="option-box"></span>
+                <span class="option-label">从未或过去一年未使用过任何上述超前消费工具（将自动跳转至原因说明）</span>
+              </label>
+            </div>
+            <p class="field-error" role="alert"></p>
+          </div>
+
+          <!-- 分支 A：超前消费使用人群 -->
+          <div class="branch-group" id="branchUsers" hidden>
+            <div class="branch-banner">已展开“超前消费使用经历”专属题组（Q8–Q11）</div>
+
+            <!-- Q8 -->
+            <div class="question-block" data-qid="q8" data-required="true" data-branch="user">
               <div class="question-head">
-                <span class="q-num">Q4</span>
+                <span class="q-num">Q8</span>
                 <div class="q-text-wrap">
-                  <label class="q-title">您就读高校所在城市的级别为？<span class="req-mark">*</span></label>
+                  <label class="q-title">您使用超前消费工具的频率主要属于哪种情况？<span class="req-mark">*</span></label>
                   <span class="q-type-hint">单选题</span>
                 </div>
               </div>
-              <div class="options-grid cols-3">
+              <div class="options-stack">
                 <label class="option-item">
-                  <input type="radio" name="q4" value="一线及新一线城市" />
+                  <input type="radio" name="q8" value="高频默认支付" />
                   <span class="option-box"></span>
-                  <span class="option-label">一线及新一线城市</span>
+                  <span class="option-label">高频使用，几乎作为每天扫码或网购的默认支付方式</span>
                 </label>
                 <label class="option-item">
-                  <input type="radio" name="q4" value="二线城市" />
+                  <input type="radio" name="q8" value="每周数次" />
                   <span class="option-box"></span>
-                  <span class="option-label">二线城市</span>
+                  <span class="option-label">每周使用数次，主要用于部分较大金额支出或网购凑单</span>
                 </label>
                 <label class="option-item">
-                  <input type="radio" name="q4" value="三线及以下城市" />
+                  <input type="radio" name="q8" value="仅大额或急需时" />
                   <span class="option-box"></span>
-                  <span class="option-label">三线及以下城市</span>
+                  <span class="option-label">仅在购买大件商品（如手机、电脑）或短期周转时偶尔使用</span>
+                </label>
+                <label class="option-item">
+                  <input type="radio" name="q8" value="曾开通目前已基本停用" />
+                  <span class="option-box"></span>
+                  <span class="option-label">曾经使用过，目前已主动减少或基本停用</span>
                 </label>
               </div>
               <p class="field-error" role="alert"></p>
             </div>
 
-            <!-- Q5 -->
-            <div class="question-block" data-qid="q5" data-required="true" data-max="3">
+            <!-- Q9 -->
+            <div class="question-block" data-qid="q9" data-required="true" data-max="3" data-branch="user">
               <div class="question-head">
-                <span class="q-num">Q5</span>
+                <span class="q-num">Q9</span>
                 <div class="q-text-wrap">
-                  <label class="q-title">您目前的生活费主要来源有哪些？<span class="req-mark">*</span></label>
+                  <label class="q-title">您使用超前消费工具主要集中在哪些消费场景？<span class="req-mark">*</span></label>
                   <span class="q-type-hint">多选题 · 最多选择 3 项</span>
                 </div>
               </div>
               <div class="options-grid cols-2">
                 <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q5" value="家庭定期给付" />
+                  <input type="checkbox" name="q9" value="日常小额高频" />
                   <span class="option-box"></span>
-                  <span class="option-label">家庭按月或定期给付</span>
+                  <span class="option-label">日常高频小额消费（点外卖、买日用品）</span>
                 </label>
                 <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q5" value="奖助学金" />
+                  <input type="checkbox" name="q9" value="数码电子换新" />
                   <span class="option-box"></span>
-                  <span class="option-label">学校奖学金或助学金</span>
+                  <span class="option-label">换新数码电子产品（手机、电脑、耳机等）</span>
                 </label>
                 <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q5" value="兼职实习" />
+                  <input type="checkbox" name="q9" value="美妆服饰鞋包" />
                   <span class="option-box"></span>
-                  <span class="option-label">兼职、实习或勤工助学</span>
+                  <span class="option-label">购买美妆护肤或品牌服饰鞋包</span>
                 </label>
                 <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q5" value="创业或副业" />
+                  <input type="checkbox" name="q9" value="学习考证培训" />
                   <span class="option-box"></span>
-                  <span class="option-label">自主创业或线上副业收入</span>
+                  <span class="option-label">考证培训、考研课程或专业设备购置</span>
                 </label>
                 <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q5" value="助学贷款等资助" />
+                  <input type="checkbox" name="q9" value="文旅社交体验" />
                   <span class="option-box"></span>
-                  <span class="option-label">国家助学贷款等教育资助</span>
+                  <span class="option-label">旅游出行、演唱会及节日社交消费</span>
+                </label>
+                <label class="option-item is-checkbox">
+                  <input type="checkbox" name="q9" value="临时应急周转" />
+                  <span class="option-box"></span>
+                  <span class="option-label">临时应急周转（就医、垫付或突发开支）</span>
                 </label>
               </div>
               <p class="field-error" role="alert"></p>
             </div>
 
-            <!-- Q6 -->
-            <div class="question-block" data-qid="q6" data-required="true">
+            <!-- Q10 -->
+            <div class="question-block" data-qid="q10" data-required="true" data-max="3" data-branch="user">
               <div class="question-head">
-                <span class="q-num">Q6</span>
+                <span class="q-num">Q10</span>
                 <div class="q-text-wrap">
-                  <label class="q-title">您目前每月平均可支配生活费（不含学费及大额一次性支出）大约处于哪个区间？<span class="req-mark">*</span></label>
-                  <span class="q-type-hint">单选题 · 互斥区间</span>
+                  <label class="q-title">促使您选择超前消费的主要原因有哪些？<span class="req-mark">*</span></label>
+                  <span class="q-type-hint">多选题 · 最多选择 3 项</span>
                 </div>
               </div>
-              <div class="options-grid cols-3">
-                <label class="option-item">
-                  <input type="radio" name="q6" value="1000元及以下" />
+              <div class="options-stack">
+                <label class="option-item is-checkbox">
+                  <input type="checkbox" name="q10" value="免息优惠划算" />
                   <span class="option-box"></span>
-                  <span class="option-label">1000元及以下</span>
+                  <span class="option-label">免息分期或平台立减券划算，将现金留着吃利息或灵活支配</span>
+                </label>
+                <label class="option-item is-checkbox">
+                  <input type="checkbox" name="q10" value="平滑现金流压力" />
+                  <span class="option-box"></span>
+                  <span class="option-label">单笔支出偏大或资金尚未到账，用于平滑短期现金流</span>
+                </label>
+                <label class="option-item is-checkbox">
+                  <input type="checkbox" name="q10" value="提前体验心仪商品" />
+                  <span class="option-box"></span>
+                  <span class="option-label">不想长时间攒钱等待，希望提前享受心仪商品或品质升级</span>
+                </label>
+                <label class="option-item is-checkbox">
+                  <input type="checkbox" name="q10" value="平台默认引导" />
+                  <span class="option-box"></span>
+                  <span class="option-label">结账时系统默认优先扣款或提示一键开通，顺手采用</span>
+                </label>
+                <label class="option-item is-checkbox">
+                  <input type="checkbox" name="q10" value="周围同学影响" />
+                  <span class="option-box"></span>
+                  <span class="option-label">身边室友或同龄人普遍使用，消费习惯互相影响</span>
+                </label>
+              </div>
+              <p class="field-error" role="alert"></p>
+            </div>
+
+            <!-- Q11a -->
+            <div class="question-block" data-qid="q11a" data-required="true" data-branch="user">
+              <div class="question-head">
+                <span class="q-num">Q11</span>
+                <div class="q-text-wrap">
+                  <label class="q-title">截至目前，您在偿还超前消费账单时的真实财务状态最接近哪一项？<span class="req-mark">*</span></label>
+                  <span class="q-type-hint">单选题</span>
+                </div>
+              </div>
+              <div class="blueprint-note" data-blueprint>
+                <strong>核心因变量：</strong>直接区分“工具便利型（轻松全额还清）”与“债务承压型（压缩开支/分期延缓/逾期周转）”，可用于二元或有序 Logistic 回归分析。
+              </div>
+              <div class="options-stack">
+                <label class="option-item">
+                  <input type="radio" name="q11a" value="轻松全额按时还清" />
+                  <span class="option-box"></span>
+                  <span class="option-label">始终全额按时还款，且完全不影响正常生活开销</span>
                 </label>
                 <label class="option-item">
-                  <input type="radio" name="q6" value="1001-1500元" />
+                  <input type="radio" name="q11a" value="按时还但压缩下月开支" />
                   <span class="option-box"></span>
-                  <span class="option-label">1001–1500元</span>
+                  <span class="option-label">能按时还款，但偶尔需要压缩下月饮食娱乐或向父母临时求助</span>
                 </label>
                 <label class="option-item">
-                  <input type="radio" name="q6" value="1501-2000元" />
+                  <input type="radio" name="q11a" value="使用过最低还款或分期" />
                   <span class="option-box"></span>
-                  <span class="option-label">1501–2000元</span>
+                  <span class="option-label">曾使用过“最低还款”或账单分期，以延缓当月还款压力</span>
                 </label>
                 <label class="option-item">
-                  <input type="radio" name="q6" value="2001-3000元" />
+                  <input type="radio" name="q11a" value="曾逾期或跨平台周转" />
                   <span class="option-box"></span>
-                  <span class="option-label">2001–3000元</span>
+                  <span class="option-label">曾出现过逾期记录，或需要拆借不同平台资金来偿还旧账</span>
                 </label>
-                <label class="option-item">
-                  <input type="radio" name="q6" value="3000元以上" />
+              </div>
+              <p class="field-error" role="alert"></p>
+            </div>
+          </div>
+
+          <!-- 分支 B：未使用超前消费人群 -->
+          <div class="branch-group" id="branchNonUsers" hidden>
+            <div class="branch-banner is-calm">已为您跳转至“理性量入为出原因”题（Q11）</div>
+
+            <div class="question-block" data-qid="q11b" data-required="true" data-max="3" data-branch="nonuser">
+              <div class="question-head">
+                <span class="q-num">Q11</span>
+                <div class="q-text-wrap">
+                  <label class="q-title">您选择不使用超前消费工具的主要原因有哪些？<span class="req-mark">*</span></label>
+                  <span class="q-type-hint">多选题 · 最多选择 3 项</span>
+                </div>
+              </div>
+              <div class="options-stack">
+                <label class="option-item is-checkbox">
+                  <input type="checkbox" name="q11b" value="现有资金足以覆盖" />
                   <span class="option-box"></span>
-                  <span class="option-label">3000元以上</span>
+                  <span class="option-label">现有资金与储蓄足以覆盖需求，坚持量入为出</span>
+                </label>
+                <label class="option-item is-checkbox">
+                  <input type="checkbox" name="q11b" value="担心利息与过度消费" />
+                  <span class="option-box"></span>
+                  <span class="option-label">担心陷入分期手续费、滞纳金或不知不觉过度消费的陷阱</span>
+                </label>
+                <label class="option-item is-checkbox">
+                  <input type="checkbox" name="q11b" value="厌恶负债心理压力" />
+                  <span class="option-box"></span>
+                  <span class="option-label">厌恶提前负债带来的心理压力，也担心误触征信风险</span>
+                </label>
+                <label class="option-item is-checkbox">
+                  <input type="checkbox" name="q11b" value="家庭或个人观念反对" />
+                  <span class="option-box"></span>
+                  <span class="option-label">家庭教育或个人理财观念明确不赞成借贷消费</span>
+                </label>
+                <label class="option-item is-checkbox">
+                  <input type="checkbox" name="q11b" value="流程繁琐或隐私顾虑" />
+                  <span class="option-box"></span>
+                  <span class="option-label">对互联网信贷平台隐私协议存疑，或认为开通认证繁琐</span>
                 </label>
               </div>
               <p class="field-error" role="alert"></p>
@@ -347,738 +658,163 @@
           </div>
         </section>
 
-          <!-- 第二部分 -->
-          <section class="survey-section" id="part-2" data-qualified-only>
-            <header class="section-header">
-              <span class="section-tag">第二部分</span>
-              <h2 class="section-title">日常消费习惯与理性消费倾向</h2>
-              <p class="section-desc">请结合您近半年来的实际消费行为与真实想法作答，选项没有对错之分。</p>
-            </header>
+        <!-- 第四部分 -->
+        <section class="survey-section" id="part-4" data-qualified-only>
+          <header class="section-header">
+            <span class="section-tag">第四部分</span>
+            <h2 class="section-title">金融风险认知与平衡态度</h2>
+            <p class="section-desc">无论您是否使用过超前消费工具，您的认知判断对本研究都同样重要。</p>
+          </header>
 
-            <!-- Q7 -->
-            <div class="question-block" data-qid="q7" data-required="true" data-max="3">
-              <div class="question-head">
-                <span class="q-num">Q7</span>
-                <div class="q-text-wrap">
-                  <label class="q-title">您每月生活费最主要集中在哪些支出类别？<span class="req-mark">*</span></label>
-                  <span class="q-type-hint">多选题 · 最多选择 3 项</span>
-                </div>
-              </div>
-              <div class="options-grid cols-2">
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q7" value="日常餐饮零食" />
-                  <span class="option-box"></span>
-                  <span class="option-label">日常餐饮与零食饮品</span>
-                </label>
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q7" value="服饰美妆护理" />
-                  <span class="option-box"></span>
-                  <span class="option-label">服饰鞋包与美妆护肤</span>
-                </label>
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q7" value="社交娱乐游戏" />
-                  <span class="option-box"></span>
-                  <span class="option-label">社交聚餐、观影及游戏充值</span>
-                </label>
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q7" value="学习考证资料" />
-                  <span class="option-box"></span>
-                  <span class="option-label">教材资料、网课及考证培训</span>
-                </label>
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q7" value="数码电子配件" />
-                  <span class="option-box"></span>
-                  <span class="option-label">数码电子产品及周边配件</span>
-                </label>
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q7" value="旅游爱好兴趣" />
-                  <span class="option-box"></span>
-                  <span class="option-label">旅游出行与兴趣收藏（盲盒、运动等）</span>
-                </label>
-              </div>
-              <p class="field-error" role="alert"></p>
-            </div>
-
-            <!-- Q8 -->
-            <div class="question-block" data-qid="q8" data-required="true">
-              <div class="question-head">
-                <span class="q-num">Q8</span>
-                <div class="q-text-wrap">
-                  <label class="q-title">在日常消费过程中，您是否有制定预算或记录账单的习惯？<span class="req-mark">*</span></label>
-                  <span class="q-type-hint">单选题</span>
-                </div>
-              </div>
-              <div class="options-stack">
-                <label class="option-item">
-                  <input type="radio" name="q8" value="严格预算并复盘" />
-                  <span class="option-box"></span>
-                  <span class="option-label">每月大致规划预算，并定期查看或记录收支账单</span>
-                </label>
-                <label class="option-item">
-                  <input type="radio" name="q8" value="偶尔查看账单" />
-                  <span class="option-box"></span>
-                  <span class="option-label">较少主动记账，仅在大额消费或月末感觉钱紧时查看</span>
-                </label>
-                <label class="option-item">
-                  <input type="radio" name="q8" value="从不做预算" />
-                  <span class="option-box"></span>
-                  <span class="option-label">基本不做预算或记账，随用随花</span>
-                </label>
-              </div>
-              <p class="field-error" role="alert"></p>
-            </div>
-
-            <!-- Q9 量表矩阵 -->
-            <div class="question-block" data-qid="q9" data-required="true" data-type="matrix">
-              <div class="question-head">
-                <span class="q-num">Q9</span>
-                <div class="q-text-wrap">
-                  <label class="q-title">请根据您过去半年的真实消费体验，评价对以下描述的符合程度：<span class="req-mark">*</span></label>
-                  <span class="q-type-hint">5级 Likert 量表矩阵（1 = 非常不符合，5 = 非常符合）</span>
-                </div>
-              </div>
-              <div class="blueprint-note" data-blueprint>
-                <strong>信效度与质控设计：</strong>涵盖“理性规划（a）”“自控力（b）”“冲动/营销敏感（c，反向计分）”“攀比面子（d，反向计分）”“储蓄意识（f）”，可计算 Cronbach's α 信度系数并做因子分析；第 e 项为<strong>注意力检验题</strong>，用于数据清洗阶段识别随意勾选的无效问卷。
-              </div>
-
-              <div class="likert-matrix" role="group" aria-label="消费行为倾向评分">
-                <div class="likert-header-row" aria-hidden="true">
-                  <div class="likert-stmt-col">测量题项</div>
-                  <div class="likert-scale-cols">
-                    <span>1<br /><small>非常不符合</small></span>
-                    <span>2<br /><small>不太符合</small></span>
-                    <span>3<br /><small>一般</small></span>
-                    <span>4<br /><small>比较符合</small></span>
-                    <span>5<br /><small>非常符合</small></span>
-                  </div>
-                </div>
-
-                <div class="likert-row" data-subqid="q9_a">
-                  <div class="likert-stmt">购买非必需品前，我通常会跨平台比价或等待促销折扣后再下单。</div>
-                  <div class="likert-options">
-                    <label class="likert-cell"><input type="radio" name="q9_a" value="1" /><span>1</span><small class="mobile-scale-label">非常不符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_a" value="2" /><span>2</span><small class="mobile-scale-label">不太符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_a" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_a" value="4" /><span>4</span><small class="mobile-scale-label">比较符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_a" value="5" /><span>5</span><small class="mobile-scale-label">非常符合</small></label>
-                  </div>
-                </div>
-
-                <div class="likert-row" data-subqid="q9_b">
-                  <div class="likert-stmt">当心仪商品超出本月剩余预算时，我能够果断放弃或延后购买。</div>
-                  <div class="likert-options">
-                    <label class="likert-cell"><input type="radio" name="q9_b" value="1" /><span>1</span><small class="mobile-scale-label">非常不符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_b" value="2" /><span>2</span><small class="mobile-scale-label">不太符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_b" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_b" value="4" /><span>4</span><small class="mobile-scale-label">比较符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_b" value="5" /><span>5</span><small class="mobile-scale-label">非常符合</small></label>
-                  </div>
-                </div>
-
-                <div class="likert-row" data-subqid="q9_c">
-                  <div class="likert-stmt">面对直播间“限时秒杀”“满减凑单”或博主种草时，我容易产生计划外下单。</div>
-                  <div class="likert-options">
-                    <label class="likert-cell"><input type="radio" name="q9_c" value="1" /><span>1</span><small class="mobile-scale-label">非常不符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_c" value="2" /><span>2</span><small class="mobile-scale-label">不太符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_c" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_c" value="4" /><span>4</span><small class="mobile-scale-label">比较符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_c" value="5" /><span>5</span><small class="mobile-scale-label">非常符合</small></label>
-                  </div>
-                </div>
-
-                <div class="likert-row" data-subqid="q9_d">
-                  <div class="likert-stmt">有时我会为了融入社交圈或追求品牌质感，购买高于自己当前消费水平的商品。</div>
-                  <div class="likert-options">
-                    <label class="likert-cell"><input type="radio" name="q9_d" value="1" /><span>1</span><small class="mobile-scale-label">非常不符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_d" value="2" /><span>2</span><small class="mobile-scale-label">不太符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_d" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_d" value="4" /><span>4</span><small class="mobile-scale-label">比较符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_d" value="5" /><span>5</span><small class="mobile-scale-label">非常符合</small></label>
-                  </div>
-                </div>
-
-                <div class="likert-row is-check-row" data-subqid="q9_e">
-                  <div class="likert-stmt">为确保问卷填写认真有效，本题请直接选择“4（比较符合）”。</div>
-                  <div class="likert-options">
-                    <label class="likert-cell"><input type="radio" name="q9_e" value="1" /><span>1</span><small class="mobile-scale-label">非常不符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_e" value="2" /><span>2</span><small class="mobile-scale-label">不太符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_e" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_e" value="4" /><span>4</span><small class="mobile-scale-label">比较符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_e" value="5" /><span>5</span><small class="mobile-scale-label">非常符合</small></label>
-                  </div>
-                </div>
-
-                <div class="likert-row" data-subqid="q9_f">
-                  <div class="likert-stmt">我每月会有意识地结余一部分生活费，作为应急储备或个人储蓄。</div>
-                  <div class="likert-options">
-                    <label class="likert-cell"><input type="radio" name="q9_f" value="1" /><span>1</span><small class="mobile-scale-label">非常不符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_f" value="2" /><span>2</span><small class="mobile-scale-label">不太符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_f" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_f" value="4" /><span>4</span><small class="mobile-scale-label">比较符合</small></label>
-                    <label class="likert-cell"><input type="radio" name="q9_f" value="5" /><span>5</span><small class="mobile-scale-label">非常符合</small></label>
-                  </div>
-                </div>
-              </div>
-              <p class="field-error" role="alert"></p>
-            </div>
-
-            <!-- Q10 -->
-            <div class="question-block" data-qid="q10" data-required="true">
-              <div class="question-head">
-                <span class="q-num">Q10</span>
-                <div class="q-text-wrap">
-                  <label class="q-title">当某个月出现临时超支时，您通常会优先采取哪种应对方式？<span class="req-mark">*</span></label>
-                  <span class="q-type-hint">单选题</span>
-                </div>
-              </div>
-              <div class="options-grid cols-2">
-                <label class="option-item">
-                  <input type="radio" name="q10" value="压缩后续开支" />
-                  <span class="option-box"></span>
-                  <span class="option-label">主动压缩后续几周餐饮或娱乐开销</span>
-                </label>
-                <label class="option-item">
-                  <input type="radio" name="q10" value="动用存款或兼职" />
-                  <span class="option-box"></span>
-                  <span class="option-label">动用个人既有储蓄或通过兼职补足</span>
-                </label>
-                <label class="option-item">
-                  <input type="radio" name="q10" value="向家人求助" />
-                  <span class="option-box"></span>
-                  <span class="option-label">向父母或亲友申请额外补贴</span>
-                </label>
-                <label class="option-item">
-                  <input type="radio" name="q10" value="使用信用工具" />
-                  <span class="option-box"></span>
-                  <span class="option-label">使用信用支付或分期功能延后还款</span>
-                </label>
-              </div>
-              <p class="field-error" role="alert"></p>
-            </div>
-          </section>
-
-          <!-- 第三部分 -->
-          <section class="survey-section" id="part-3" data-qualified-only>
-            <header class="section-header">
-              <span class="section-tag">第三部分</span>
-              <h2 class="section-title">超前消费行为现状与动因</h2>
-              <p class="section-desc">本部分所指“超前消费工具”包括花呗、白条、分付、信用卡、消费分期等先消费后付款产品。</p>
-            </header>
-
-            <!-- Q11 核心分流题 -->
-            <div class="question-block" data-qid="q11" data-required="true">
-              <div class="question-head">
-                <span class="q-num">Q11</span>
-                <div class="q-text-wrap">
-                  <label class="q-title">在过去一年中，您使用过以下哪些具有“先消费、后付款”或分期性质的工具？<span class="req-mark">*</span></label>
-                  <span class="q-type-hint">多选题 · 选择最后一项将自动跳过使用细节题</span>
-                </div>
-              </div>
-              <div class="blueprint-note" data-blueprint>
-                <strong>跳题分流核心：</strong>选“未使用过任何上述超前消费工具”时，自动互斥清除其他选项并跳转至 <strong>Q16b（未使用原因）</strong>；勾选任意信用工具则展开 <strong>Q12–Q16a</strong> 深度行为题组。
-              </div>
-              <div class="options-grid cols-2">
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q11" value="支付宝花呗/借呗" />
-                  <span class="option-box"></span>
-                  <span class="option-label">支付宝花呗 / 借呗</span>
-                </label>
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q11" value="京东白条/金条" />
-                  <span class="option-box"></span>
-                  <span class="option-label">京东白条 / 金条</span>
-                </label>
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q11" value="微信分付/微粒贷" />
-                  <span class="option-box"></span>
-                  <span class="option-label">微信分付 / 微粒贷</span>
-                </label>
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q11" value="银行信用卡或校园卡" />
-                  <span class="option-box"></span>
-                  <span class="option-label">银行信用卡或校园分期卡</span>
-                </label>
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q11" value="电商平台自带分期" />
-                  <span class="option-box"></span>
-                  <span class="option-label">电商平台“先用后付”或自带分期</span>
-                </label>
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q11" value="其他信用分期工具" />
-                  <span class="option-box"></span>
-                  <span class="option-label">其他分期商城或小额信贷服务</span>
-                </label>
-                <label class="option-item is-checkbox is-exclusive span-full">
-                  <input type="checkbox" name="q11" value="未使用过任何超前消费工具" data-exclusive="true" />
-                  <span class="option-box"></span>
-                  <span class="option-label">从未或过去一年未使用过任何上述超前消费工具（将自动跳转至原因说明）</span>
-                </label>
-              </div>
-              <p class="field-error" role="alert"></p>
-            </div>
-
-            <!-- 分支 A：超前消费使用人群 -->
-            <div class="branch-group" id="branchUsers" hidden>
-              <div class="branch-banner">已展开“超前消费使用经历”专属题组（Q12–Q16a）</div>
-
-              <!-- Q12 -->
-              <div class="question-block" data-qid="q12" data-required="true" data-branch="user">
-                <div class="question-head">
-                  <span class="q-num">Q12</span>
-                  <div class="q-text-wrap">
-                    <label class="q-title">您目前使用超前消费工具的频率大约是？<span class="req-mark">*</span></label>
-                    <span class="q-type-hint">单选题</span>
-                  </div>
-                </div>
-                <div class="options-stack">
-                  <label class="option-item">
-                    <input type="radio" name="q12" value="高频默认支付" />
-                    <span class="option-box"></span>
-                    <span class="option-label">高频使用，几乎作为每天扫码或网购的默认支付方式</span>
-                  </label>
-                  <label class="option-item">
-                    <input type="radio" name="q12" value="每周数次" />
-                    <span class="option-box"></span>
-                    <span class="option-label">每周使用数次，主要用于部分较大金额支出或网购凑单</span>
-                  </label>
-                  <label class="option-item">
-                    <input type="radio" name="q12" value="仅大额或急需时" />
-                    <span class="option-box"></span>
-                    <span class="option-label">仅在购买大件商品（如手机、电脑）或短期周转时偶尔使用</span>
-                  </label>
-                  <label class="option-item">
-                    <input type="radio" name="q12" value="曾开通目前已基本停用" />
-                    <span class="option-box"></span>
-                    <span class="option-label">曾经使用过，目前已主动减少或基本停用</span>
-                  </label>
-                </div>
-                <p class="field-error" role="alert"></p>
-              </div>
-
-              <!-- Q13 -->
-              <div class="question-block" data-qid="q13" data-required="true" data-branch="user">
-                <div class="question-head">
-                  <span class="q-num">Q13</span>
-                  <div class="q-text-wrap">
-                    <label class="q-title">近三个月，您平均每月的超前消费额（含当月信用账单与分期月供）约占月均生活费的比例是？<span class="req-mark">*</span></label>
-                    <span class="q-type-hint">单选题</span>
-                  </div>
-                </div>
-                <div class="blueprint-note" data-blueprint>
-                  <strong>统计指标：</strong>“超前消费渗透率 / 杠杆比”，是衡量大学生“工具便利型超前”与“债务依赖型超前”的核心分类变量。
-                </div>
-                <div class="options-stack">
-                  <label class="option-item">
-                    <input type="radio" name="q13" value="10%及以下" />
-                    <span class="option-box"></span>
-                    <span class="option-label">10% 及以下（仅图支付便利或优惠，月底可毫无压力全额还清）</span>
-                  </label>
-                  <label class="option-item">
-                    <input type="radio" name="q13" value="11%-30%" />
-                    <span class="option-box"></span>
-                    <span class="option-label">11%–30%</span>
-                  </label>
-                  <label class="option-item">
-                    <input type="radio" name="q13" value="31%-50%" />
-                    <span class="option-box"></span>
-                    <span class="option-label">31%–50%</span>
-                  </label>
-                  <label class="option-item">
-                    <input type="radio" name="q13" value="51%-80%" />
-                    <span class="option-box"></span>
-                    <span class="option-label">51%–80%</span>
-                  </label>
-                  <label class="option-item">
-                    <input type="radio" name="q13" value="80%以上" />
-                    <span class="option-box"></span>
-                    <span class="option-label">80% 以上（甚至接近或超出月生活费总额）</span>
-                  </label>
-                </div>
-                <p class="field-error" role="alert"></p>
-              </div>
-
-              <!-- Q14 -->
-              <div class="question-block" data-qid="q14" data-required="true" data-max="3" data-branch="user">
-                <div class="question-head">
-                  <span class="q-num">Q14</span>
-                  <div class="q-text-wrap">
-                    <label class="q-title">您使用超前消费工具主要集中在哪些消费场景？<span class="req-mark">*</span></label>
-                    <span class="q-type-hint">多选题 · 最多选择 3 项</span>
-                  </div>
-                </div>
-                <div class="options-grid cols-2">
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q14" value="日常小额高频" />
-                    <span class="option-box"></span>
-                    <span class="option-label">日常高频小额消费（点外卖、买日用品）</span>
-                  </label>
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q14" value="数码电子换新" />
-                    <span class="option-box"></span>
-                    <span class="option-label">换新数码电子产品（手机、电脑、耳机等）</span>
-                  </label>
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q14" value="美妆服饰鞋包" />
-                    <span class="option-box"></span>
-                    <span class="option-label">购买美妆护肤或品牌服饰鞋包</span>
-                  </label>
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q14" value="学习考证培训" />
-                    <span class="option-box"></span>
-                    <span class="option-label">考证培训、考研课程或专业设备购置</span>
-                  </label>
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q14" value="文旅社交体验" />
-                    <span class="option-box"></span>
-                    <span class="option-label">旅游出行、演唱会及节日社交消费</span>
-                  </label>
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q14" value="临时应急周转" />
-                    <span class="option-box"></span>
-                    <span class="option-label">临时应急周转（就医、垫付或突发开支）</span>
-                  </label>
-                </div>
-                <p class="field-error" role="alert"></p>
-              </div>
-
-              <!-- Q15 -->
-              <div class="question-block" data-qid="q15" data-required="true" data-max="3" data-branch="user">
-                <div class="question-head">
-                  <span class="q-num">Q15</span>
-                  <div class="q-text-wrap">
-                    <label class="q-title">促使您选择超前消费的主要原因有哪些？<span class="req-mark">*</span></label>
-                    <span class="q-type-hint">多选题 · 最多选择 3 项</span>
-                  </div>
-                </div>
-                <div class="options-stack">
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q15" value="免息优惠划算" />
-                    <span class="option-box"></span>
-                    <span class="option-label">免息分期或平台立减券划算，将现金留着吃利息/理财</span>
-                  </label>
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q15" value="平滑现金流压力" />
-                    <span class="option-box"></span>
-                    <span class="option-label">生活费尚未到账或单笔支出偏大，用于平滑短期现金流</span>
-                  </label>
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q15" value="提前体验心仪商品" />
-                    <span class="option-box"></span>
-                    <span class="option-label">不想长时间攒钱等待，希望提前享受心仪商品或品质升级</span>
-                  </label>
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q15" value="平台默认引导" />
-                    <span class="option-box"></span>
-                    <span class="option-label">结账时系统默认优先使用或提示一键免密开通，顺手采用</span>
-                  </label>
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q15" value="周围同学影响" />
-                    <span class="option-box"></span>
-                    <span class="option-label">身边室友或同龄人普遍使用，消费习惯互相影响</span>
-                  </label>
-                </div>
-                <p class="field-error" role="alert"></p>
-              </div>
-
-              <!-- Q16a -->
-              <div class="question-block" data-qid="q16a" data-required="true" data-branch="user">
-                <div class="question-head">
-                  <span class="q-num">Q16</span>
-                  <div class="q-text-wrap">
-                    <label class="q-title">截至目前，您在偿还超前消费账单时的真实财务状态最接近哪一项？<span class="req-mark">*</span></label>
-                    <span class="q-type-hint">单选题</span>
-                  </div>
-                </div>
-                <div class="options-stack">
-                  <label class="option-item">
-                    <input type="radio" name="q16a" value="轻松全额按时还清" />
-                    <span class="option-box"></span>
-                    <span class="option-label">始终全额按时还款，且完全不影响正常生活开销</span>
-                  </label>
-                  <label class="option-item">
-                    <input type="radio" name="q16a" value="按时还但压缩下月开支" />
-                    <span class="option-box"></span>
-                    <span class="option-label">能按时还款，但偶尔需要压缩下月饮食娱乐或向父母临时求助</span>
-                  </label>
-                  <label class="option-item">
-                    <input type="radio" name="q16a" value="使用过最低还款或分期" />
-                    <span class="option-box"></span>
-                    <span class="option-label">曾使用过“最低还款”或账单分期，以延缓当月还款压力</span>
-                  </label>
-                  <label class="option-item">
-                    <input type="radio" name="q16a" value="曾逾期或跨平台周转" />
-                    <span class="option-box"></span>
-                    <span class="option-label">曾出现过逾期记录，或需要拆借不同平台资金来偿还旧账</span>
-                  </label>
-                </div>
-                <p class="field-error" role="alert"></p>
+          <!-- Q12 -->
+          <div class="question-block" data-qid="q12" data-required="true">
+            <div class="question-head">
+              <span class="q-num">Q12</span>
+              <div class="q-text-wrap">
+                <label class="q-title">对于消费信贷产品的“分期手续费”与“实际年化利率（APR）”，您的了解程度是？<span class="req-mark">*</span></label>
+                <span class="q-type-hint">单选题</span>
               </div>
             </div>
+            <div class="options-stack">
+              <label class="option-item">
+                <input type="radio" name="q12" value="非常清楚并会换算APR" />
+                <span class="option-box"></span>
+                <span class="option-label">非常清楚，明白名义费率与实际年化利率的差异，且会估算成本</span>
+              </label>
+              <label class="option-item">
+                <input type="radio" name="q12" value="大致知道有手续费" />
+                <span class="option-box"></span>
+                <span class="option-label">大致知道分期需付手续费，但平时很少核算实际年化利率</span>
+              </label>
+              <label class="option-item">
+                <input type="radio" name="q12" value="仅关注每天或每期几元" />
+                <span class="option-box"></span>
+                <span class="option-label">主要关注“每日几元”或“每期多还几十元”的页面提示，不清楚真实利率</span>
+              </label>
+              <label class="option-item">
+                <input type="radio" name="q12" value="完全不了解" />
+                <span class="option-box"></span>
+                <span class="option-label">完全不了解分期费率的计算方式</span>
+              </label>
+            </div>
+            <p class="field-error" role="alert"></p>
+          </div>
 
-            <!-- 分支 B：未使用超前消费人群 -->
-            <div class="branch-group" id="branchNonUsers" hidden>
-              <div class="branch-banner is-calm">已为您跳转至“理性量入为出原因”题（Q16）</div>
-
-              <div class="question-block" data-qid="q16b" data-required="true" data-max="3" data-branch="nonuser">
-                <div class="question-head">
-                  <span class="q-num">Q16</span>
-                  <div class="q-text-wrap">
-                    <label class="q-title">您选择不使用超前消费工具的主要原因有哪些？<span class="req-mark">*</span></label>
-                    <span class="q-type-hint">多选题 · 最多选择 3 项</span>
-                  </div>
-                </div>
-                <div class="options-stack">
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q16b" value="现有资金足以覆盖" />
-                    <span class="option-box"></span>
-                    <span class="option-label">现有生活费与储蓄足以覆盖需求，坚持量入为出</span>
-                  </label>
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q16b" value="担心利息与过度消费" />
-                    <span class="option-box"></span>
-                    <span class="option-label">担心陷入分期手续费、滞纳金或不知不觉过度消费的陷阱</span>
-                  </label>
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q16b" value="厌恶负债心理压力" />
-                    <span class="option-box"></span>
-                    <span class="option-label">厌恶提前负债带来的心理压力，也担心误触征信风险</span>
-                  </label>
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q16b" value="家庭或个人观念反对" />
-                    <span class="option-box"></span>
-                    <span class="option-label">家庭教育或个人理财观念明确不赞成借贷消费</span>
-                  </label>
-                  <label class="option-item is-checkbox">
-                    <input type="checkbox" name="q16b" value="流程繁琐或隐私顾虑" />
-                    <span class="option-box"></span>
-                    <span class="option-label">对互联网信贷平台隐私协议存疑，或认为开通认证繁琐</span>
-                  </label>
-                </div>
-                <p class="field-error" role="alert"></p>
+          <!-- Q13 态度量表 -->
+          <div class="question-block" data-qid="q13" data-required="true" data-type="matrix">
+            <div class="question-head">
+              <span class="q-num">Q13</span>
+              <div class="q-text-wrap">
+                <label class="q-title">请评价您对以下有关超前消费与风险观点的认同程度：<span class="req-mark">*</span></label>
+                <span class="q-type-hint">5级 Likert 量表（1 = 非常不同意，5 = 非常同意）</span>
               </div>
             </div>
-          </section>
-
-          <!-- 第四部分 -->
-          <section class="survey-section" id="part-4" data-qualified-only>
-            <header class="section-header">
-              <span class="section-tag">第四部分</span>
-              <h2 class="section-title">金融风险认知与平衡消费态度</h2>
-              <p class="section-desc">无论您是否使用过超前消费工具，您的认知判断对本研究都同样重要。</p>
-            </header>
-
-            <!-- Q17 -->
-            <div class="question-block" data-qid="q17" data-required="true">
-              <div class="question-head">
-                <span class="q-num">Q17</span>
-                <div class="q-text-wrap">
-                  <label class="q-title">对于消费信贷产品的“分期手续费”与“实际年化利率（APR）”，您的了解程度是？<span class="req-mark">*</span></label>
-                  <span class="q-type-hint">单选题</span>
+            <div class="likert-matrix" role="group" aria-label="风险认知态度评分">
+              <div class="likert-header-row" aria-hidden="true">
+                <div class="likert-stmt-col">观点陈述</div>
+                <div class="likert-scale-cols">
+                  <span>1<br /><small>非常不同意</small></span>
+                  <span>2<br /><small>不太同意</small></span>
+                  <span>3<br /><small>一般</small></span>
+                  <span>4<br /><small>比较同意</small></span>
+                  <span>5<br /><small>非常同意</small></span>
                 </div>
               </div>
-              <div class="options-stack">
-                <label class="option-item">
-                  <input type="radio" name="q17" value="非常清楚并会换算APR" />
-                  <span class="option-box"></span>
-                  <span class="option-label">非常清楚，明白名义费率与实际年化利率的差异，且会估算成本</span>
-                </label>
-                <label class="option-item">
-                  <input type="radio" name="q17" value="大致知道有手续费" />
-                  <span class="option-box"></span>
-                  <span class="option-label">大致知道分期需付手续费，但平时很少核算实际年化利率</span>
-                </label>
-                <label class="option-item">
-                  <input type="radio" name="q17" value="仅关注每天或每期几元" />
-                  <span class="option-box"></span>
-                  <span class="option-label">主要关注“每日几元”或“每期多还几十元”的页面提示，不清楚真实利率</span>
-                </label>
-                <label class="option-item">
-                  <input type="radio" name="q17" value="完全不了解" />
-                  <span class="option-box"></span>
-                  <span class="option-label">完全不了解分期费率的计算方式</span>
-                </label>
-              </div>
-              <p class="field-error" role="alert"></p>
-            </div>
 
-            <!-- Q18 态度量表 -->
-            <div class="question-block" data-qid="q18" data-required="true" data-type="matrix">
-              <div class="question-head">
-                <span class="q-num">Q18</span>
-                <div class="q-text-wrap">
-                  <label class="q-title">请评价您对以下有关超前消费与金融风险观点的认同程度：<span class="req-mark">*</span></label>
-                  <span class="q-type-hint">5级 Likert 量表（1 = 非常不同意，5 = 非常同意）</span>
+              <div class="likert-row" data-subqid="q13_a">
+                <div class="likert-stmt">在可控预算内利用“免息分期”购买学习或工作刚需大件，属于合理的资金配置。</div>
+                <div class="likert-options">
+                  <label class="likert-cell"><input type="radio" name="q13_a" value="1" /><span>1</span><small class="mobile-scale-label">非常不同意</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_a" value="2" /><span>2</span><small class="mobile-scale-label">不太同意</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_a" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_a" value="4" /><span>4</span><small class="mobile-scale-label">比较同意</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_a" value="5" /><span>5</span><small class="mobile-scale-label">非常同意</small></label>
                 </div>
               </div>
-              <div class="likert-matrix" role="group" aria-label="风险认知态度评分">
-                <div class="likert-header-row" aria-hidden="true">
-                  <div class="likert-stmt-col">观点陈述</div>
-                  <div class="likert-scale-cols">
-                    <span>1<br /><small>非常不同意</small></span>
-                    <span>2<br /><small>不太同意</small></span>
-                    <span>3<br /><small>一般</small></span>
-                    <span>4<br /><small>比较同意</small></span>
-                    <span>5<br /><small>非常同意</small></span>
-                  </div>
-                </div>
 
-                <div class="likert-row" data-subqid="q18_a">
-                  <div class="likert-stmt">在可控预算内利用“免息分期”购买学习或工作刚需大件，属于合理的资金配置。</div>
-                  <div class="likert-options">
-                    <label class="likert-cell"><input type="radio" name="q18_a" value="1" /><span>1</span><small class="mobile-scale-label">非常不同意</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_a" value="2" /><span>2</span><small class="mobile-scale-label">不太同意</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_a" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_a" value="4" /><span>4</span><small class="mobile-scale-label">比较同意</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_a" value="5" /><span>5</span><small class="mobile-scale-label">非常同意</small></label>
-                  </div>
-                </div>
-
-                <div class="likert-row" data-subqid="q18_b">
-                  <div class="likert-stmt">平台“先用后付”“0首付”等低门槛设计，明显削弱了花钱时的心理痛感。</div>
-                  <div class="likert-options">
-                    <label class="likert-cell"><input type="radio" name="q18_b" value="1" /><span>1</span><small class="mobile-scale-label">非常不同意</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_b" value="2" /><span>2</span><small class="mobile-scale-label">不太同意</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_b" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_b" value="4" /><span>4</span><small class="mobile-scale-label">比较同意</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_b" value="5" /><span>5</span><small class="mobile-scale-label">非常同意</small></label>
-                  </div>
-                </div>
-
-                <div class="likert-row" data-subqid="q18_c">
-                  <div class="likert-stmt">频繁使用信用支付容易让人高估自己的实际支付能力，从而累积隐性负债。</div>
-                  <div class="likert-options">
-                    <label class="likert-cell"><input type="radio" name="q18_c" value="1" /><span>1</span><small class="mobile-scale-label">非常不同意</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_c" value="2" /><span>2</span><small class="mobile-scale-label">不太同意</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_c" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_c" value="4" /><span>4</span><small class="mobile-scale-label">比较同意</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_c" value="5" /><span>5</span><small class="mobile-scale-label">非常同意</small></label>
-                  </div>
-                </div>
-
-                <div class="likert-row" data-subqid="q18_d">
-                  <div class="likert-stmt">我清楚一旦消费信贷发生逾期，可能影响个人征信及未来的求职或房贷资格。</div>
-                  <div class="likert-options">
-                    <label class="likert-cell"><input type="radio" name="q18_d" value="1" /><span>1</span><small class="mobile-scale-label">非常不同意</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_d" value="2" /><span>2</span><small class="mobile-scale-label">不太同意</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_d" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_d" value="4" /><span>4</span><small class="mobile-scale-label">比较同意</small></label>
-                    <label class="likert-cell"><input type="radio" name="q18_d" value="5" /><span>5</span><small class="mobile-scale-label">非常同意</small></label>
-                  </div>
+              <div class="likert-row" data-subqid="q13_b">
+                <div class="likert-stmt">平台“先用后付”“0首付”等低门槛设计，明显削弱了花钱时的心理痛感。</div>
+                <div class="likert-options">
+                  <label class="likert-cell"><input type="radio" name="q13_b" value="1" /><span>1</span><small class="mobile-scale-label">非常不同意</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_b" value="2" /><span>2</span><small class="mobile-scale-label">不太同意</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_b" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_b" value="4" /><span>4</span><small class="mobile-scale-label">比较同意</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_b" value="5" /><span>5</span><small class="mobile-scale-label">非常同意</small></label>
                 </div>
               </div>
-              <p class="field-error" role="alert"></p>
-            </div>
 
-            <!-- Q19 -->
-            <div class="question-block" data-qid="q19" data-required="true" data-max="3">
-              <div class="question-head">
-                <span class="q-num">Q19</span>
-                <div class="q-text-wrap">
-                  <label class="q-title">您认为引导大学生树立健康理性消费观、防范过度负债，最有效的方式有哪些？<span class="req-mark">*</span></label>
-                  <span class="q-type-hint">多选题 · 最多选择 3 项</span>
+              <div class="likert-row" data-subqid="q13_c">
+                <div class="likert-stmt">频繁使用信用支付容易让人高估自己的实际支付能力，从而累积隐性负债。</div>
+                <div class="likert-options">
+                  <label class="likert-cell"><input type="radio" name="q13_c" value="1" /><span>1</span><small class="mobile-scale-label">非常不同意</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_c" value="2" /><span>2</span><small class="mobile-scale-label">不太同意</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_c" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_c" value="4" /><span>4</span><small class="mobile-scale-label">比较同意</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_c" value="5" /><span>5</span><small class="mobile-scale-label">非常同意</small></label>
                 </div>
               </div>
-              <div class="options-stack">
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q19" value="高校普及实用理财教育" />
-                  <span class="option-box"></span>
-                  <span class="option-label">高校开设实用的个人理财、信用管理与防金融陷阱课程</span>
-                </label>
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q19" value="平台显性标明APR并取消默认勾选" />
-                  <span class="option-box"></span>
-                  <span class="option-label">平台显著标明实际年化利率，取消结账时默认勾选信用支付</span>
-                </label>
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q19" value="设置大学生授信上限与冷静期" />
-                  <span class="option-box"></span>
-                  <span class="option-label">针对在校生设置合理授信额度上限与大额消费冷静期提醒</span>
-                </label>
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q19" value="个人养成记账与强制储蓄" />
-                  <span class="option-box"></span>
-                  <span class="option-label">个人坚持记账复盘与强制储蓄，建立“延迟满足”习惯</span>
-                </label>
-                <label class="option-item is-checkbox">
-                  <input type="checkbox" name="q19" value="家庭建立良性财务沟通" />
-                  <span class="option-box"></span>
-                  <span class="option-label">家庭与学生建立透明的财务沟通，明确大额支出的支持边界</span>
-                </label>
-              </div>
-              <p class="field-error" role="alert"></p>
-            </div>
-          </section>
 
-          <!-- 第五部分：开放式回答区域 -->
-          <section class="survey-section" id="part-5" data-qualified-only>
-            <header class="section-header">
-              <span class="section-tag">第五部分</span>
-              <h2 class="section-title">开放式回答与经验建议</h2>
-              <p class="section-desc">以下两道开放题为选填项，您的真实感受将为报告的质性分析与对策建议提供宝贵参考。</p>
-            </header>
-
-            <!-- Q20 -->
-            <div class="question-block" data-qid="q20" data-required="false">
-              <div class="question-head">
-                <span class="q-num">Q20</span>
-                <div class="q-text-wrap">
-                  <label class="q-title" for="q20Input">如果向刚入学的大一新生分享一条“消费避坑经验”，您最想说什么？</label>
-                  <span class="q-type-hint">简答题 · 选填，限 200 字以内</span>
-                </div>
-              </div>
-              <div class="blueprint-note" data-blueprint>
-                <strong>质性分析用途：</strong>用于提取大学生消费痛点高频词云（TF-IDF / LDA 主题聚类），为正大杯决赛答辩与“对策建议”章节提供一手真实原声引用。
-              </div>
-              <div class="textarea-wrap">
-                <textarea
-                  id="q20Input"
-                  name="q20"
-                  rows="3"
-                  maxlength="200"
-                  placeholder="例如：别被直播间凑单满减诱导，只买原本就列在清单上的东西；慎用分期买非刚需电子产品……"
-                ></textarea>
-                <div class="textarea-footer">
-                  <span class="textarea-hint">请结合自身或身边经历简述</span>
-                  <span class="char-counter" data-for="q20Input">0 / 200</span>
+              <div class="likert-row" data-subqid="q13_d">
+                <div class="likert-stmt">我清楚一旦消费信贷发生逾期，可能影响个人征信及未来的求职或房贷资格。</div>
+                <div class="likert-options">
+                  <label class="likert-cell"><input type="radio" name="q13_d" value="1" /><span>1</span><small class="mobile-scale-label">非常不同意</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_d" value="2" /><span>2</span><small class="mobile-scale-label">不太同意</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_d" value="3" /><span>3</span><small class="mobile-scale-label">一般</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_d" value="4" /><span>4</span><small class="mobile-scale-label">比较同意</small></label>
+                  <label class="likert-cell"><input type="radio" name="q13_d" value="5" /><span>5</span><small class="mobile-scale-label">非常同意</small></label>
                 </div>
               </div>
             </div>
+            <p class="field-error" role="alert"></p>
+          </div>
+        </section>
 
-            <!-- Q21 -->
-            <div class="question-block" data-qid="q21" data-required="false">
-              <div class="question-head">
-                <span class="q-num">Q21</span>
-                <div class="q-text-wrap">
-                  <label class="q-title" for="q21Input">您对校园消费氛围、信贷平台宣传规范，或本次调查问卷本身还有哪些补充建议？</label>
-                  <span class="q-type-hint">开放题 · 选填，限 400 字以内</span>
-                </div>
-              </div>
-              <div class="textarea-wrap">
-                <textarea
-                  id="q21Input"
-                  name="q21"
-                  rows="4"
-                  maxlength="400"
-                  placeholder="欢迎填写您观察到的校园消费现象、平台引导痛点，或对本研究的建议"
-                ></textarea>
-                <div class="textarea-footer">
-                  <span class="textarea-hint">完全匿名提交，可自由发表看法</span>
-                  <span class="char-counter" data-for="q21Input">0 / 400</span>
-                </div>
+        <!-- 第五部分：开放式回答区域 -->
+        <section class="survey-section" id="part-5" data-qualified-only>
+          <header class="section-header">
+            <span class="section-tag">第五部分</span>
+            <h2 class="section-title">开放式建议</h2>
+            <p class="section-desc">以下开放题为选填项，您的真实感受将为报告对策建议提供宝贵参考。</p>
+          </header>
+
+          <!-- Q14 -->
+          <div class="question-block" data-qid="q14" data-required="false">
+            <div class="question-head">
+              <span class="q-num">Q14</span>
+              <div class="q-text-wrap">
+                <label class="q-title" for="q14Input">关于大学生平衡“理性消费”与“超前消费”，您最想分享的一条避坑经验或对校园/平台的改进建议是？</label>
+                <span class="q-type-hint">开放题 · 选填，限 300 字以内</span>
               </div>
             </div>
-          </section>
+            <div class="blueprint-note" data-blueprint>
+              <strong>质性分析用途：</strong>用于提取大学生消费痛点与治理诉求高频词云（TF-IDF / 主题聚类），为正大杯决赛答辩与“对策建议”章节提供一手真实原声引用。
+            </div>
+            <div class="textarea-wrap">
+              <textarea
+                id="q14Input"
+                name="q14"
+                rows="4"
+                maxlength="300"
+                placeholder="例如：别被直播间凑单满减诱导；建议电商平台取消结账默认勾选信用支付，显性标明分期实际年化利率……"
+              ></textarea>
+              <div class="textarea-footer">
+                <span class="textarea-hint">完全匿名提交，可自由发表看法</span>
+                <span class="char-counter" data-for="q14Input">0 / 300</span>
+              </div>
+            </div>
+          </div>
+        </section>
 
-          <!-- 提交区域 -->
-          <footer class="submit-bar" data-qualified-only>
-            <div class="submit-summary">
-              <p class="submit-status-text" id="submitStatusText">请核对全部必填项后提交问卷。</p>
-            </div>
-            <div class="submit-actions">
-              <button type="button" class="btn-ghost" id="resetFormBtn">清空重填</button>
-              <button type="submit" class="btn-primary btn-submit" id="submitBtn">提交答卷</button>
-            </div>
-          </footer>
+        <!-- 提交区域 -->
+        <footer class="submit-bar" data-qualified-only>
+          <div class="submit-summary">
+            <p class="submit-status-text" id="submitStatusText">请核对全部必填项后提交问卷。</p>
+          </div>
+          <div class="submit-actions">
+            <button type="button" class="btn-ghost" id="resetFormBtn">清空重填</button>
+            <button type="submit" class="btn-primary btn-submit" id="submitBtn">提交答卷</button>
+          </div>
+        </footer>
       </form>
 
       <!-- 提交完成回执与画像反馈 -->
